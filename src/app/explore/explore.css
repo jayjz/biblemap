@@ -2,3 +2,7 @@
 .atlas-navigation a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: .25em; }
 .atlas-navigation a:hover { text-decoration: underline; }
 .atlas-navigation a:focus-visible { outline: 2px solid #f5d490; outline-offset: 2px; }
+
+.atlas-navigation { align-items: center; gap: .7rem; }
+.atlas-navigation > nav { display: flex; flex-wrap: wrap; gap: .15rem .75rem; }
+@media (max-width: 360px) { .atlas-navigation { gap: .4rem; padding-inline: .45rem; } .atlas-navigation > nav { gap: .5rem; } }

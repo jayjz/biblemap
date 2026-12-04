@@ -1,3 +1,4 @@
+import { SiteRouteMenu } from "@/features/navigation/SiteNavigation";
 import Link from "next/link";
 import { JAMES_MOVEMENTS } from "@/content/james";
 import { JamesExperience } from "./JamesExperience";
@@ -10,9 +11,10 @@ import cinema from "./cinematic.module.css";
 export function JamesEncounter({ reading = false }: { reading?: boolean }) {
   return <div data-james-shell className={`${styles.shell} ${reading ? styles.reading : ""}`}>
     <a className={styles.skip} href="#james-main">Skip to the story</a>
-    <header className={styles.header}>
+    <header className={styles.header} data-biblemap-header="">
       <Link href="/" prefetch={false} className={styles.wordmark}>BibleMap<span>The human story</span></Link>
       <nav aria-label="Leave or change the reading"><Link href="/human-story/worlds/saints/" prefetch={false}>All lives</Link><Link href={reading ? "/human-story/james/" : "/human-story/james/reading/"} prefetch={false}>{reading ? "Visual encounter" : "Simple reading"}</Link></nav>
+      <SiteRouteMenu />
     </header>
     <main id="james-main" tabIndex={-1}>
       <section className={`${styles.opening} ${reading ? "" : cinema.entrance}`} aria-labelledby="james-title">

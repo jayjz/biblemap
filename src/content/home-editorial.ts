@@ -6,6 +6,17 @@ export const HOME_INTRO = {
   description: "Explore Scripture through human lives, places and the things they leave behind.",
 } as const;
 
+/** Review-only opening; narrative summary draws on Jonah 3:10 and 4:1–5. */
+export const HOME_THRESHOLD = {
+  premise: "A city is spared.",
+  question: "Why is Jonah angry?",
+  situation: "In the book of Jonah, God spares Nineveh. Jonah is angry. He goes out of the city and waits to see what will happen.",
+  passage: "/jonah/#jonah-4-anger",
+  placePrompt: "Nineveh is a real place. Locate the ancient city without assuming we know where Jonah sat.",
+  place: "/explore/?place=nineveh&from=jonah-3-mercy",
+  sourceIds: ["web-jonah"],
+} as const;
+
 export const HOME_INVITATIONS = {
   pliny: {
     name: "Pliny", title: "A kind of commonwealth.", setting: "Bithynia-Pontus · early second century",

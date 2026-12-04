@@ -1,5 +1,7 @@
 "use client";
 
+import { SiteRouteMenu } from "@/features/navigation/SiteNavigation";
+
 import { createContext, useContext, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import Link from "next/link";
 import styles from "./pliny-v3.module.css";
@@ -33,13 +35,14 @@ export function PlinyReader({ children, sentence }: { children: ReactNode; sente
   }
   return <KeptSentence.Provider value={{ ready, kept, toggle: () => setKept(value => !value), release }}><div className={styles.encounter} data-encounter="pliny" data-version="4" data-enhanced={ready} data-kept={kept} data-motion="off">
     <a href="#pliny-main" className={styles.skip}>Skip to the reading</a>
-    <header className={styles.header}>
+    <header className={styles.header} data-biblemap-header="">
       <Link prefetch={false} href="/" className={styles.brand}>BibleMap</Link>
       <Link prefetch={false} href="/human-story/worlds/witnesses/" className={styles.back}>Historical witnesses</Link>
       <div className={styles.tools}>
         {ready && kept ? <a href="#pliny-comparison" className={styles.keptLink}>First letter kept<span aria-hidden="true"> ↙</span></a> : null}
         <a ref={sourcesLink} href="#pliny-sources">Sources</a>
       </div>
+      <SiteRouteMenu />
     </header>
     <aside className={styles.carried} aria-label="Kept sentence from the letter to Paternus" hidden={!kept || !ready}>
       <p className={styles.carriedLabel}>From the first letter</p>

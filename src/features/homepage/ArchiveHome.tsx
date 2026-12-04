@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { HOMEPAGE, HOMEPAGE_PATHS } from "@/lib/homepage";
-import { HOME_INTRO } from "@/content/home-editorial";
 import { VISITOR_HUMAN_GRAPH } from "@/content/visitor-human-story";
 import { WORLDS } from "@/features/human-story/worlds";
 import { ConnectedExplorer } from "@/features/human-story/ConnectedExplorer";
 import { FeaturedEncounters } from "@/features/human-story/FeaturedEncounters";
+import { HomeNavigation } from "@/features/navigation/SiteNavigation";
 import { ArchiveArt } from "./ArchiveArt";
+import { StoryThreshold } from "./StoryThreshold";
 import { Invitation, Arrow } from "./Invitation";
 import styles from "./archive.module.css";
 
@@ -23,16 +24,17 @@ const comparisonSources = comparison.sourceIds.map(id => {
 export function ArchiveHome() {
   return <div className={styles.archive}>
     <a className={styles.skip} href="#main">Skip to content</a>
-    <header className={styles.header}>
-      <Link prefetch={false} href="/" className={styles.wordmark} aria-label="BibleMap: The human story">BibleMap<span>Scripture · lives · places</span></Link>
-      <nav aria-label="Homepage navigation"><a href="#encounters">The encounters</a><a href="#discover">Discover</a><Link prefetch={false} href="/explore/">Open Atlas<Arrow /></Link></nav>
-    </header>
+    <HomeNavigation />
     <main id="main" tabIndex={-1}>
-      <section className={styles.opening} aria-labelledby="archive-title">
-        <div className={styles.intro}><h1 id="archive-title">{HOME_INTRO.title}</h1><p>{HOME_INTRO.description}</p></div>
+      <StoryThreshold />
+      <section className={styles.opening} id="featured-reading" aria-labelledby="pliny-invitation-title">
+        <div className={styles.heroInvitation}>
+          <p className={styles.featureLabel}>Featured reading</p>
+          <Invitation entry={HOMEPAGE.hero} hero />
+        </div>
         <ArchiveArt id="pliny" />
-        <div className={styles.heroInvitation}><Invitation entry={HOMEPAGE.hero} hero /></div>
       </section>
+      <FeaturedEncounters />
       <div className={styles.thread} id="paths">
         <p><span className={styles.kind}>An editorial connection</span><Link prefetch={false} href="/human-story/paths/a-name-under-pressure/">{comparison.label}<Arrow /></Link></p>
         <div>
@@ -40,7 +42,6 @@ export function ArchiveHome() {
           {HOMEPAGE_PATHS.length > 0 && <details><summary>All reading paths</summary><ul>{HOMEPAGE_PATHS.map(path => <li key={path.id}><Link prefetch={false} href={`/human-story/paths/${path.id}/`}>{path.title}</Link></li>)}</ul></details>}
         </div>
       </div>
-      <FeaturedEncounters />
       <section className={styles.discovery} id="discover" aria-labelledby="readings-title" tabIndex={-1}>
         <div className={styles.sectionHeading}><h2 id="readings-title">The world opens further.</h2><p>Find a person, a passage, a place. Follow the sources and the connections.</p></div>
         <nav aria-label="Explore the five worlds" className={styles.worlds}>{WORLDS.map(world => <Link prefetch={false} key={world.id} href={`/human-story/worlds/${world.id}/`}>{world.name}</Link>)}</nav>

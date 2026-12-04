@@ -17,11 +17,6 @@
 .archive details a { overflow-wrap: anywhere; }
 .skip { position: absolute; top: -100px; left: 1rem; background: var(--paper); padding: .7rem 1rem; z-index: 20; }
 .skip:focus { top: 1rem; }
-.header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem; padding: 1.1rem 4.5%; border-bottom: 1px solid var(--rule); }
-.wordmark { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1.5rem; font: 600 1.9rem var(--font-playfair),Georgia,serif; letter-spacing: -.05em; text-decoration: none; min-height: 44px; }
-.wordmark span { font: 400 .75rem var(--font-geist-sans),Arial,sans-serif; letter-spacing: 0; }
-.header nav { display: flex; flex-wrap: wrap; gap: 1.6rem; font-size: .8rem; }
-.header nav a { display: inline-flex; align-items: center; gap: 1rem; min-height: 44px; }
 .opening { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr); grid-template-rows: auto 1fr; max-width: 1600px; margin-inline: auto; }
 .intro { padding: clamp(2rem,4vw,3.6rem) 7% 0; }
 .intro h1 { font-size: clamp(3.4rem,6.3vw,6.4rem); }
@@ -96,8 +91,7 @@
   .thread { grid-template-columns: minmax(0,1fr); gap: 0; }.thomas .invitation { padding-top: 2rem; }
 }
 @media (max-width:700px) {
-  .header { padding: .8rem 1.3rem; gap: .1rem; }.wordmark { width: 100%; justify-content: space-between; font-size: 1.6rem; gap: 1rem; }.wordmark span { font-size: .65rem; }
-  .header nav { gap: 1.5rem; font-size: .75rem; }.opening { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,8.75rem),1fr)); padding: 1.8rem 1.3rem 0; gap: 1.6rem 1rem; }
+  .opening { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,8.75rem),1fr)); padding: 1.8rem 1.3rem 0; gap: 1.6rem 1rem; }
   .intro { padding: 0; }.intro h1 { font-size: clamp(2.5rem,10.8vw,3.7rem); max-width: 8ch; }.intro > p { font-size: .85rem; line-height: 1.65; margin-top: 1rem; }
   .opening > .art { grid-row: auto; grid-column: auto; max-width: 180px; margin-inline: auto; background: transparent; color: var(--ink); padding: 0; align-self: center; }.opening > .art figcaption { font-size: .65rem; }.opening > .art .artTitle { display: none; }.opening > .art summary { font-size: .65rem; }.opening > .art details[open] { font-size: .7rem; }
   .heroInvitation { grid-column: 1/-1; padding: 0 0 1.8rem; }.invitation h2 { font-size: 2.05rem; max-width: 18ch; }.invitation h3 { font-size: 2.2rem; }.invitationText { margin-top: 1.1rem !important; }.setting { margin-block: 1rem !important; }
@@ -109,3 +103,19 @@
   .evidence { display: block; padding: 2rem 1.3rem; }.evidence > p { margin-top: 1.2rem; }.evidence details { margin-top: .7rem; }.footer { padding: 1.5rem 1.3rem; }
 }
 @media (prefers-reduced-motion: reduce) { .archive *, .archive *::before, .archive *::after { scroll-behavior: auto; } }
+
+/* After the narrative opening, the archive returns to a brighter reading room. */
+.opening { grid-template-rows: auto; gap: clamp(1rem, 4vw, 3.75rem); padding: clamp(2rem, 6vw, 6rem) clamp(1.25rem, 5.5vw, 5rem); align-items: center; }
+.opening > .art { grid-row: auto; padding: 1.25rem 0 1.15rem; background: transparent; color: var(--ink); border-block: 1px solid var(--rule); }
+.opening > .art .imageFrame { width: min(100%, 230px); }
+.heroInvitation { padding: 0; grid-column: 1; }
+.featureLabel { margin-block-end: 1rem !important; color: var(--red); text-transform: uppercase; letter-spacing: .14em; font-size: .75rem; font-weight: 650; }
+.encounters { padding-block-end: clamp(2rem, 5vw, 4.5rem); }
+.jonahMargin { order: -1; padding: clamp(1.2rem, 4vw, 2.6rem); margin-block-end: 1.5rem !important; border-block: 1px solid var(--rule); background: #e9e2d4; }
+.jonahMargin a { display: inline-flex; align-items: center; min-height: 44px; color: var(--red); }
+@media (max-width:700px) {
+  .opening { grid-template-columns: minmax(0,1fr); }
+  .opening > .art { grid-column: 1; width: 100%; max-width: none; }
+  .opening > .art .artTitle { display: block; }
+  .opening > .art figcaption, .opening > .art summary { font-size: .8rem; }
+}

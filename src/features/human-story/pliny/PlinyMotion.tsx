@@ -1,5 +1,7 @@
 "use client";
 
+import { SiteRouteMenu } from "@/features/navigation/SiteNavigation";
+
 import { useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import Link from "next/link";
 import { PLINY_MOVEMENTS } from "@/content/pliny";
@@ -45,7 +47,7 @@ export function PlinyMotion({ children }: { children: ReactNode }) {
     <div ref={root} className={styles.encounter} data-encounter="pliny" data-motion={enabled && !reduced ? "on" : "off"}>
       <a href="#pliny-main" className={styles.skip}>Skip to the encounter</a>
       <div className={styles.chrome}>
-      <header className={styles.header}>
+      <header className={styles.header} data-biblemap-header="">
         <Link prefetch={false} href="/" className={styles.brand}>BibleMap<span>The human story</span></Link>
         <Link prefetch={false} href="/human-story/worlds/witnesses/" className={styles.back}>Historical witnesses</Link>
         <div className={styles.tools}>
@@ -55,6 +57,7 @@ export function PlinyMotion({ children }: { children: ReactNode }) {
             {reduced ? "Reduced motion" : `Motion ${enabled ? "on" : "off"}`}
           </button>}
         </div>
+        <SiteRouteMenu />
       </header>
       <nav className={styles.progress} aria-label="The five movements">
         {PLINY_MOVEMENTS.map((movement) => <a key={movement.id} href={`#${movement.id}`}

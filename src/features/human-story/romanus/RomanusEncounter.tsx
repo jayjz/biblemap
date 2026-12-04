@@ -1,3 +1,4 @@
+import { SiteRouteMenu } from "@/features/navigation/SiteNavigation";
 import Link from "next/link";
 import { ROMANUS_ENTRY, ROMANUS_MOVEMENTS, ROMANUS_LEAVES, type RomanusMovement } from "@/content/romanus";
 import { ROMANUS_MEDIA } from "@/content/romanus-media";
@@ -64,9 +65,10 @@ export function RomanusEncounter({ reading = false }: { reading?: boolean }) {
   const [world, refusal, wound, accounts, memory] = ROMANUS_MOVEMENTS;
   return <div className={`${styles.page} ${reading ? styles.reading : ""}`}>
     <a className={styles.skip} href="#romanus-main">Skip to the story</a>
-    <header className={styles.masthead}>
+    <header className={styles.masthead} data-biblemap-header="">
       <Link prefetch={false} href="/" className={styles.brand}>BibleMap<span>The human story</span></Link>
       <div><Link prefetch={false} href={reading ? "/human-story/romanus/" : "/human-story/romanus/reading/"}>{reading ? "Illustrated journey" : "Simple reading"}</Link><a href="#romanus-research">Sources</a></div>
+      <SiteRouteMenu />
     </header>
     <main id="romanus-main" tabIndex={-1}>
       <article data-entry="romanus">

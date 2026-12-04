@@ -1,3 +1,4 @@
+import { SiteRouteMenu } from "@/features/navigation/SiteNavigation";
 import { CLAIMS, MOVEMENTS } from "@/content/lachish/narrative";
 import Link from "next/link";
 import { ClaimNotes, ClaimText, LachishSources, ScriptureQuotation } from "./LachishSources";
@@ -10,7 +11,7 @@ export function LachishEncounter() {
   return <main className="lachish" id="lachish-top">
     <SourceNavigation />
     <a className="lachish-skip" href="#before-the-siege">Skip to the narrative</a>
-    <header className="lachish-header"><Link href="/" prefetch={false} className="lachish-brand">BIBLEMAP</Link><span className="lachish-header-rule"/><span>701 BC · Kingdom of Judah</span><a href="#sources">Sources</a></header>
+    <header className="lachish-header" data-biblemap-header=""><Link href="/" prefetch={false} className="lachish-brand">BIBLEMAP</Link><span className="lachish-header-rule"/><span>701 BC · Kingdom of Judah</span><SiteRouteMenu /><a href="#sources">Sources</a></header>
     <section className="lachish-opening" aria-labelledby="lachish-title">
       <LachishMedia name="city" className="lachish-city" width={1536} height={1024} eager alt="Original AI-generated artistic evocation of a walled Judean hilltop city, with homes rising behind its defenses. Layout and buildings are hypothetical." />
       <div className="lachish-opening-copy"><h1 id="lachish-title">Lachish<span>Before the walls fell</span></h1><p className="lachish-subtitle">A city caught between an empire and its king.</p><span className="lachish-gold-rule"/><ClaimText id="threshold"/><a className="lachish-action" href="#before-the-siege">Enter the city <span aria-hidden="true">→</span></a><a className="lachish-text-link" href="#the-walls">Examine the relief</a></div>

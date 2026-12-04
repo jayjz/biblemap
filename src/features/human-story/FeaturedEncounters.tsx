@@ -16,7 +16,7 @@ export function FeaturedEncounters() {
         if (entry.id !== "perpetua" && entry.id !== "jonah" && entry.id !== "thomas") throw new Error(`No homepage composition for ${entry.id}`);
         return <article key={entry.id} id={entry.id === "thomas" ? "thomas-invitation" : `${entry.id}-invitation`} className={styles[entry.id]} aria-label={copy.name}>
           <Invitation entry={entry} />
-          <ArchiveArt id={entry.id} />
+          {entry.id === "jonah" ? <p className={styles.jonahMargin}><a href="#opening-art">Return to Jonah’s sculpture and its story</a></p> : <ArchiveArt id={entry.id} />}
           {entry.id === "thomas" && <div className={styles.sayings}><p><strong>The Gospel of Thomas</strong>A separately attributed sayings collection. Its authorship is uncertain.</p><Link prefetch={false} href="/human-story/thomas/sayings/">Explore the sayings & manuscripts</Link></div>}
         </article>;
       })}

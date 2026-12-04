@@ -1,5 +1,7 @@
 "use client";
 
+import { SiteRouteMenu } from "@/features/navigation/SiteNavigation";
+
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore, type MouseEvent } from "react";
 import { sceneFromHash } from "@/domain/story";
@@ -73,10 +75,11 @@ export function StoryReader({ story, authorReview = false, localReview = false, 
       const heading = document.getElementById(`${active.id}-heading`);
       heading?.focus(); heading?.scrollIntoView({ block: "start", behavior: "instant" });
     }}>Skip to scripture</a>
-    <header className="story-topbar">
+    <header className="story-topbar" data-biblemap-header="">
       <Link className="story-brand" href="/" prefetch={false} onClick={clear}>BibleMap<span aria-hidden="true"> / </span><span>Stories</span></Link>
       {authorReview && <span className="story-review">Local creator review</span>}
       <Link href="/explore/" prefetch={false} onClick={clear} className="story-exit">Exit to map <span aria-hidden="true">↗</span></Link>
+      <SiteRouteMenu />
     </header>
     <main id="story-main">
       <div className="story-intro">

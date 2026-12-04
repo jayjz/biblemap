@@ -1,3 +1,4 @@
+import { SiteRouteMenu } from "@/features/navigation/SiteNavigation";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import type { WorldId } from "@/domain/human-story";
@@ -23,7 +24,7 @@ export function HumanStoryFrame({
       <a className={styles.skip} href="#main">
         Skip to content
       </a>
-      <header className={styles.header}>
+      <header className={styles.header} data-biblemap-header="">
         <Link
           prefetch={false}
           className={styles.wordmark}
@@ -51,6 +52,7 @@ export function HumanStoryFrame({
         <Link prefetch={false} className={styles.atlasLink} href="/explore/">
           Open Atlas <span aria-hidden="true">↗</span>
         </Link>
+        <SiteRouteMenu />
       </header>
       <main id="main" tabIndex={-1}>
         {children}

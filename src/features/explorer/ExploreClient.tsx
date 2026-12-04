@@ -1,5 +1,7 @@
 "use client";
 
+import { SiteRouteMenu } from "@/features/navigation/SiteNavigation";
+
 import dynamic from "next/dynamic";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { useSearchParams } from "next/navigation";
@@ -26,10 +28,10 @@ function Explorer() {
 
 export default function ExplorePage() {
   return <>
-    <nav className="atlas-navigation" aria-label="Atlas navigation">
+    <div className="atlas-navigation"><nav aria-label="Atlas navigation">
       <Link href="/" prefetch={false} onNavigate={leaveLegacyRoot}>BibleMap home</Link>
       <a href="/jonah/#jonah-1-calling">Read Jonah</a>
-    </nav>
+    </nav><SiteRouteMenu /></div>
     <Suspense fallback={<div role="status" className="flex items-center justify-center w-screen h-screen bg-[#002b36] text-[#a6b7b7]">Loading the biblical atlas…</div>}><Explorer /></Suspense>
   </>;
 }

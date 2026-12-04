@@ -20,7 +20,7 @@ test("the living archive enters the actual V4 encounter and preserves the select
   await page.getByRole("link", { name: /Begin with the household letter/ }).click();
   await expect(page.locator("#pliny-household")).toBeInViewport();
   await page.goto("/");
-  await page.getByRole("link", { name: "The encounters", exact: true }).click();
+  await page.getByRole("link", { name: "People & lives", exact: true }).click();
   await expect(page.locator("#encounters")).toBeFocused();
   await page.getByRole("link", { name: "Meet Perpetua & Felicity", exact: true }).click();
   await expect(page.getByRole("navigation", { name: "Scenes in Perpetua and Felicity" })).toBeVisible();
@@ -101,6 +101,7 @@ test("delayed and failed historical media preserve dimensions, provenance and al
   await page.route("**/media/pliny-v4/manuscript-*.webp", async route => { await imageGate; await route.continue(); });
   await page.goto("/", { waitUntil: "domcontentloaded" });
   const frame = page.locator('[data-home-art="pliny"] [data-media-state]');
+  await frame.scrollIntoViewIfNeeded(); // The manuscript now follows the opening encounter.
   await expect(frame).toHaveAttribute("data-media-state", "loading");
   const before = await frame.boundingBox();
   if (!releaseImage) throw new Error("Missing image gate");

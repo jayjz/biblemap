@@ -8,7 +8,7 @@ export function ArchiveArt({ id }: { id: HomeInvitationId }) {
   const asset = HOME_MEDIA[id];
   return <figure className={styles.art} data-home-art={id}>
     {id === "thomas" ? <div className={styles.thomasImage}><CinematicImage image="proximity" /></div> : id === "pliny" ?
-      <ArchiveImage src={HOME_MEDIA.pliny.localPath} srcSet={HOME_MEDIA.pliny.files.map(file => `${file.localPath} ${file.width}w`).join(", ")} sizes="(max-width: 700px) 180px, (max-width: 1000px) 36vw, 390px" width={600} height={833} alt={HOME_MEDIA.pliny.altText} priority /> :
+      <ArchiveImage src={HOME_MEDIA.pliny.localPath} srcSet={HOME_MEDIA.pliny.files.map(file => `${file.localPath} ${file.width}w`).join(", ")} sizes="(max-width: 700px) 180px, (max-width: 1000px) 36vw, 390px" width={600} height={833} alt={HOME_MEDIA.pliny.altText} /> :
       <ArchiveImage src={asset.localPath} alt={asset.altText} width={id === "perpetua" ? HOME_MEDIA.perpetua.width : HOME_MEDIA.jonah.width} height={id === "perpetua" ? HOME_MEDIA.perpetua.height : HOME_MEDIA.jonah.height} />}
     <figcaption>
       <p className={styles.artTitle}>{id === "pliny" ? "A later witness to Pliny’s Letters" : id === "thomas" ? "AI-generated interpretive artwork" : asset.title}</p>

@@ -1382,3 +1382,5 @@
 .immersive .worldMenu { margin-left: auto; position: relative; }
 .worldMenu summary { cursor: pointer; min-height: 44px; display: list-item; align-content: center; font-size: 0.8rem; }
 .worldMenu .nav { position: absolute; right: 0; top: 100%; z-index: 5; width: 240px; padding: 1rem; background: #201c1b; border: 1px solid #c6a69b; }
+
+@media (max-width: 720px) { .immersive .header[data-biblemap-header] { flex-direction: row; flex-wrap: wrap; align-items: center; } }

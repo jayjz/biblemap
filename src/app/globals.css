@@ -35,3 +35,11 @@ body {
   -ms-overflow-style: none;  /* IE and Edge */
   scrollbar-width: none;  /* Firefox */
 }
+
+/* The shared route disclosure is anchored to each existing story masthead. */
+[data-biblemap-header]:not(.nineveh-header) { position: relative; }
+[data-biblemap-header]:has([data-site-route-menu][open]) { z-index: 6; }
+@media (max-width: 720px) {
+  [data-biblemap-header] { flex-wrap: wrap; }
+  .nineveh-header[data-biblemap-header] > div { flex-wrap: wrap; }
+}
