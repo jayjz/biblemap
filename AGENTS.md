@@ -55,6 +55,10 @@ Do not build three disconnected applications. These are layers of one coherent e
 
 Begin with what the visitor needs to understand: the person, the setting, and the nature of the surviving account. Recognition can be a useful opening, especially in Jonah, but is not a required formula for every biblical or historical journey. Allow Scripture and other primary sources to complicate initial assumptions. Do not assign unrecorded psychology or predetermine the story's meaning. Establish a cohesive narrative before dividing it into scenes, and let each scene advance understanding rather than merely illustrate an additional event. See `docs/experience-principles.md` for the Jonah-specific recognition approach and `.agents/skills/biblemap-creative-direction/SKILL.md` for human-story guidance.
 
+### Film production
+
+For film and narration assignments, use the [BibleMap film production skill](.agents/skills/biblemap-film-production/SKILL.md). Keep voice conditioning and auditions private and follow the existing source, rights, and audio review requirements.
+
 ## Current Technical Context
 
 The current application uses:
