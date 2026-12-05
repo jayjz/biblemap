@@ -1,14 +1,22 @@
 ---
 name: biblemap-film-production
-description: Produce or review a BibleMap film or narration take. Use for source-led treatments, shot and sound planning, local Chatterbox narration, and film review.
+description: Produce or review BibleMap films, from source-grounded screenplay and local Chatterbox auditions through an audio-first timeline and finished master.
 ---
 
 # BibleMap Film Production
 
-Use [BibleMap creative direction](../biblemap-creative-direction/SKILL.md) for the narrative spine. Establish whose account survives, what changes through the story, and what remains uncertain. In the working script, distinguish quoted Scripture and primary testimony from narration, interpretation, and reconstruction. Carry the sources and translation through the edit.
+Use [BibleMap creative direction](../biblemap-creative-direction/SKILL.md) for the narrative spine. Establish whose account survives, what changes, and what remains uncertain. Distinguish quoted Scripture and primary testimony from narration, interpretation, and reconstruction. Carry the sources and translation through the edit.
 
-Give each shot a story purpose. Use a rough cut or animatic to check geography, continuity, and what a first-time viewer can follow. Let phrasing, silence, and visual holds set the pace. Use environmental sound and music where they support the story, with dialogue intelligible in the mix.
+## Narration and timing
 
-For local synthesized narration, follow [the narration workflow](../../../docs/film-narration.md). Use a reference whose speaker has authorized the intended voice synthesis. Audition short takes and listen for omissions, repetitions, pronunciation, cadence, and artifacts before cutting to them. Review the finished sequence with sound and with captions or a readable transcript. Keep voice references and audition audio in private storage.
+For all synthesized narration, use the existing local Genesis Chatterbox environment with the creator's authorized `natural.wav`, `philosopher.wav`, or `storyteller.wav`. Use another voice or service only with explicit creator authorization. Report unavailable canonical resources and keep references, transcripts, and auditions private. The [narration guide](../../../docs/film-narration.md) gives the Strawman setup, portable configuration, voice selection, and mix targets.
 
-Carry the transcript, translation and passage references, voice rights, any generator disclosure, and human audio review into the existing [media requirements](../../../public/media/AGENTS.md) for a release candidate. A film draft stays within its authorized review scope.
+Work from source-grounded screenplay through voice selection, short phrase or scene auditions, selected performance, audio timeline, picture timing, sound design, captions, artistic refinement, and final master. Confirm the spoken text and pronunciation. Derive shot and caption timing from the chosen performance and preserve meaningful pauses. Check caption timing and dialogue intelligibility in the final encoded film.
+
+## Direct and finish the film
+
+Carry forward the art direction and narrative coherence of Perpetua and The Second Gate. Open with an immediately legible human or dramatic hook. Show essential events through physical performance and observable reactions. Stage consequential actions so their beginnings, development, and effects are legible. Maintain geography and screen direction, and let environments respond to events. Give each camera move a reason. Vary editorial rhythm with the story and leave room for expressive sound and silence. Use the narration to deepen scenes that already communicate on their own.
+
+Resolve what happens and leave its significance open to reflection. Inspect rendered sequences autonomously at playback speed, revise weak staging, timing, continuity, or sound, and inspect the revised render. When assigned a complete film, deliver a verified finished master. Rough cuts and animatics are working stages. Choose the medium, visual language, and shot design that serve the passage.
+
+Follow the existing [media requirements](../../../public/media/AGENTS.md) for rights, sources, disclosure, accessibility, and human audio review. Keep a draft within its authorized review scope.

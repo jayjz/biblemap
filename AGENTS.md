@@ -57,7 +57,7 @@ Begin with what the visitor needs to understand: the person, the setting, and th
 
 ### Film production
 
-For film and narration assignments, use the [BibleMap film production skill](.agents/skills/biblemap-film-production/SKILL.md). Keep voice conditioning and auditions private and follow the existing source, rights, and audio review requirements.
+For film and narration assignments, use the [BibleMap film production skill](.agents/skills/biblemap-film-production/SKILL.md). Synthesized cinematic narration requires the local Genesis Chatterbox environment and the creator's canonical WAV library unless the creator explicitly authorizes an alternative. Select the vocal performance before timing the picture and captions. Keep voice conditioning and auditions private and follow the existing source, rights, and audio review requirements.
 
 ## Current Technical Context
 

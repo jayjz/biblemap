@@ -1,29 +1,43 @@
 # Local film narration
 
-For a new BibleMap film, invoke `$biblemap-film-production` in a Codex session rooted at the film worktree. Reuse the local Chatterbox environment and record the chosen model revision and take settings in your private production notes. Keep the source-linked transcript and publication review in the film's existing workflow.
+Invoke `$biblemap-film-production` from a BibleMap film worktree. For synthesized narration, use the existing local Genesis Chatterbox environment and a creator-owned reference from the canonical library. The creator must explicitly authorize any alternative. If local resources are unavailable, diagnose the problem before proceeding with synthesis. System voices, cloud TTS, and unrelated voices require the same explicit authorization.
 
-## Run a take
+## Select a voice
 
-The helper uses the English `ResembleAI/chatterbox` model and the Genesis settings of `0.65` exaggeration and `0.3` CFG weight. It defaults to CUDA and loads the model from an existing Hugging Face cache in offline mode. Use the existing Python environment with Chatterbox, CUDA-enabled PyTorch and SoundFile. For an intentional CPU run, pass `--device cpu`. Install or seed the model cache separately if needed. The verified Strawman environment used Python 3.11, Chatterbox TTS 0.1.7, and PyTorch 2.6.0 with CUDA 12.6.
+| Reference | Initial candidate |
+| --- | --- |
+| `natural.wav` | Conversational, grounded, intimate historical accounts |
+| `philosopher.wav` | Reflective, theological, and existential passages |
+| `storyteller.wav` | Dramatic biblical narratives, suspense, and supernatural encounters |
 
-In PowerShell, run from the repository root. Replace the example paths and filenames with your local values.
+These are creative hypotheses. Compare takes on the same representative lines and listen for text fidelity, pronunciation, cadence, emotional fit, consistency, and artifacts. Prefer one reference throughout the film. Switch only when a comparison demonstrates an improvement and the vocal transition works in the cut.
+
+## Set up and render
+
+On Strawman, dot-source the existing private setup from PowerShell:
 
 ```powershell
-$NarrationPython = 'D:/local/chatterbox/.venv/Scripts/python.exe'
-$env:BIBLEMAP_NARRATION_VOICE_DIR = 'D:/private/authorized-voice-references'
-
-# Optional. Point to the directory containing the cached English model files.
-# $env:BIBLEMAP_NARRATION_MODEL_DIR = 'D:/local/chatterbox/model-snapshot'
-
-& $NarrationPython .agents/skills/biblemap-film-production/scripts/synthesize.py `
-  --text-file 'D:/private/film/scene-01.txt' `
-  --reference 'authorized-voice.wav' --output 'scene-01-take-01.wav'
+. (Join-Path $env:LOCALAPPDATA 'BibleMap/narration.ps1')
 ```
 
-Set `HF_HOME` or `HF_HUB_CACHE` before running if the Hugging Face cache lives elsewhere. Use `--help` to see the available take settings. The reference and output arguments are WAV basenames. Choose a reference explicitly from the authorized directory and give each take a distinct output name. The text file should be a short UTF-8 passage for one take.
+For another host, set `$NarrationPython` to the existing Genesis narration environment's Python executable and `BIBLEMAP_NARRATION_VOICE_DIR` to its absolute approved `reference` directory. The Windows interpreter is `.venv/Scripts/python.exe` relative to the Genesis narration directory. Optionally set `BIBLEMAP_NARRATION_MODEL_DIR` to a trusted local English checkpoint directory, or use `HF_HOME` or `HF_HUB_CACHE` to select the existing Hugging Face cache. Keep machine-specific paths in the private setup file or shell environment.
 
-The helper writes a mono PCM WAV under the worktree's ignored `.narration-local/` directory. Reusing an output name replaces that take after synthesis succeeds. Missing voice, model, dependencies, or CUDA cause a nonzero exit with a diagnostic. Keep references, private transcripts, audition files, weights, caches, and credentials outside the repository or inside `.narration-local/`. Keep credentials in their normal local credential store when available. This workflow requires no Hugging Face token for an existing cache.
+```powershell
+& $NarrationPython .agents/skills/biblemap-film-production/scripts/synthesize.py `
+  --text-file '.narration-local/scene-01.txt' `
+  --reference 'natural.wav' --output 'scene-01-take-01.wav' --seed 9261
+```
 
-## Review a take
+The helper sets `HF_HUB_OFFLINE=1` before loading `ResembleAI/chatterbox`. That setting limits Hugging Face Hub access to the local cache. Use a separate process-level network control if comprehensive isolation is required. Reuse the existing interpreter and cached model. The verified setup used Chatterbox TTS 0.1.7, PyTorch and torchaudio 2.6.0 with CUDA 12.6, and snapshot `5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18`.
 
-Listen against the transcript and check names, places, phrasing, unnatural pauses, and the ending. Check that the WAV decodes and inspect its duration, rate, and channels with `ffprobe` or an audio editor. Use the selected take to time the edit, mix, and captions. For release, record the speaker's usage rights and generator disclosure as applicable, retain the transcript and source references, and complete the human audio review under the [media requirements](../public/media/AGENTS.md).
+Genesis starts at `--exaggeration 0.65 --cfg-weight 0.30`. Hold the phrase and seed steady when comparing voices, then compare settings and seeds on representative cues for the selected reference. The helper accepts exaggeration from 0 through 1 and CFG above 0 through 1. CUDA is the default. Use `--device cpu` explicitly for a CPU audition. Record the source cue and text revision, reference basename, model snapshot, package versions, device, seed, settings, selected filename, and measured cue times in private take notes.
+
+The helper writes mono PCM WAVs in the worktree's ignored `.narration-local/` directory. Invalid or out-of-range samples fail before PCM encoding. A successful take atomically replaces an existing output of the same name. Keep private transcripts, references, auditions, weights, caches, and credentials outside the checkout or in `.narration-local/`.
+
+## Build the cut from the vocal performance
+
+Generate emotionally coherent phrases or scenes. Retain useful breaths, cadence, and silence. Select the actual takes, then lay them out at their natural pace and measure the cue starts, ends, and intentional gaps. Use that audio timeline for shot timing. Check captions against the words and timing in the selected takes and verify them in the encoded cut. Keep narration, music, ambience, and Foley as separate stems. Mix at 48 kHz and start around −14 to −16 LUFS integrated with true peaks at or below −1 dBTP. Check intelligibility on mobile speakers and adjust for the story and destination.
+
+**Prior production practice.** Oklo's original cue generator defaulted to `philosopher.wav` at 0.64 / 0.34, with selected cue files laid into a measured timeline. Its later edit explored different performances against an already locked picture. Chernobyl: The First Night documented per-cue `philosopher.wav` at original speed, using 0.40 / 0.54 for variants 2–4 and 0.34 / 0.55 for variant 5. It trimmed quiet edges, level-matched selected cues, and ducked Foley and score under speech. Romanus generated separate lines with seeded performance presets and measured caption timing from the reads. Its records specify a supplied reference, and the preset name “storyteller” identifies a performance setting. Carry forward cue-level auditioning, measured timing, independent stems, and verification against the encoded master.
+
+For release, carry the transcript, translation, passage references, voice rights, generator disclosure, and human audio review into the existing [media requirements](../public/media/AGENTS.md).
