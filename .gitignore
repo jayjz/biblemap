@@ -65,3 +65,6 @@ npm-debug.log*
 *.sqlite
 /postgres-data/
 repomix-output.xml
+
+# Private narration inputs, takes, model weights, caches and local credentials
+/.narration-local/
