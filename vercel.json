@@ -1,23 +1,24 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "git": {
-    "deploymentEnabled": {
-      "main": false,
-      "feat/root-routing-explore-20261027": false,
-      "feat/human-story-portal": false,
-      "feat/cinematic-production-pipeline": false
-    }
-  },
-  "trailingSlash": true,
-  "cleanUrls": true,
-  "framework": null,
-  "buildCommand": "npm run build",
-  "outputDirectory": "out",
-  "installCommand": "npm ci",
-  "routes": [
-    {
-      "src": "^/404(?:\\.html)?/?$",
-      "status": 404
-    }
-  ]
+    "$schema":  "https://openapi.vercel.sh/vercel.json",
+    "git":  {
+                "deploymentEnabled":  {
+                                          "main":  false,
+                                          "feat/root-routing-explore-20261027":  false,
+                                          "feat/human-story-portal":  false,
+                                          "feat/cinematic-production-pipeline":  false,
+                                          "feat/romanus-cinematic-v2":  false
+                                      }
+            },
+    "trailingSlash":  true,
+    "cleanUrls":  true,
+    "framework":  null,
+    "buildCommand":  "npm run build",
+    "outputDirectory":  "out",
+    "installCommand":  "npm ci",
+    "routes":  [
+                   {
+                       "src":  "^/404(?:\\.html)?/?$",
+                       "status":  404
+                   }
+               ]
 }
