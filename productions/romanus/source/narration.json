@@ -1,0 +1,21 @@
+[
+  {"id":"01","cues":["Tied to a stake, Romanus|asked where the fire was."],"gap":0.42},
+  {"id":"02","cues":["The wood was ready.|It was still unlit."],"gap":0.57},
+  {"id":"03","cues":["Antioch, around AD 303."],"perform":"Antioch. Around the year three hundred and three.","gap":0.47},
+  {"id":"04","cues":["People gathered to offer|sacrifices to the gods."],"gap":0.58},
+  {"id":"05","cues":["Romanus was a Christian deacon|and exorcist from Caesarea."],"gap":0.35},
+  {"id":"06","cues":["He spoke out against|the sacrifice."],"gap":0.52},
+  {"id":"07","cues":["He was arrested|and sentenced to burn."],"gap":0.62},
+  {"id":"08","cues":["Then the sentence changed."],"gap":0.59},
+  {"id":"09","cues":["They cut out his tongue."],"gap":2.35},
+  {"id":"10","cues":["The shorter Greek account|by Eusebius"],"gap":0.16},
+  {"id":"11","cues":["records no further|words from him."],"gap":0.55},
+  {"id":"12","cues":["But a longer version|of the same work,"],"gap":0.19},
+  {"id":"13","cues":["preserved in Syriac,|tells it differently."],"gap":0.52},
+  {"id":"14","cues":["It says that God|gave him back his speech,"],"gap":0.17},
+  {"id":"15","cues":["and that he bore|witness to Christ."],"gap":0.74},
+  {"id":"16","cues":["In the shorter account,|Romanus was imprisoned."],"gap":0.46},
+  {"id":"17","cues":["He was put to death there."],"gap":0.90},
+  {"id":"18","cues":["The church remembered him|for the faith he confessed."],"gap":0.75},
+  {"id":"19","cues":["His testimony reaches us|on the page."],"gap":3.5}
+]

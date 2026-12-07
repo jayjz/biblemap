@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "complete_decode": true,
+  "frames": 1664,
+  "fps": 24,
+  "duration_seconds": 69.333333333,
+  "width": 1080,
+  "height": 1920,
+  "picture": "H.264 High, yuv420p, limited-range BT.709",
+  "audio": "AAC LC stereo, 48000 Hz",
+  "audio_duration_seconds": 69.333,
+  "lufs_integrated": -15.0,
+  "dbtp": -2.8,
+  "silence_starts_seconds": [
+    32.888583,
+    69.050021
+  ],
+  "unintended_black_intervals": [],
+  "fast_start": true,
+  "bytes": 42883650,
+  "sha256": "9dd95f15bdb375ea22f5680422a5d5cb966dbeeab84311711c9e77dc298003be",
+  "captions": {
+    "cues": 19,
+    "maximum_lines": 2,
+    "max_ms_from_acoustic_boundaries": 59.63
+  },
+  "stems": {
+    "narration": {
+      "channels": 1,
+      "sample_rate": 48000,
+      "pcm_samples_per_channel": 3328000
+    },
+    "ambience": {
+      "channels": 2,
+      "sample_rate": 48000,
+      "pcm_samples_per_channel": 3328000
+    },
+    "foley": {
+      "channels": 2,
+      "sample_rate": 48000,
+      "pcm_samples_per_channel": 3328000
+    },
+    "music": {
+      "channels": 2,
+      "sample_rate": 48000,
+      "pcm_samples_per_channel": 3328000
+    },
+    "mix": {
+      "channels": 2,
+      "sample_rate": 48000,
+      "pcm_samples_per_channel": 3328000
+    }
+  },
+  "cover_size": [
+    1080,
+    1920
+  ]
+}

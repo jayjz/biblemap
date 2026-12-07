@@ -1,0 +1,293 @@
+{
+  "fps": 24,
+  "frames": 1664,
+  "voice": "natural",
+  "cues": [
+    {
+      "id": "01",
+      "in": 0.125,
+      "limit": 3.9059791666666666,
+      "end": 3.6559791666666666,
+      "speechStart": 0.15458333333333332,
+      "speechEnd": 3.6256458333333335,
+      "captionStart": 4,
+      "captionEnd": 88,
+      "seed": 19272
+    },
+    {
+      "id": "02",
+      "in": 4.083333333333333,
+      "limit": 7.387208333333334,
+      "end": 7.137208333333334,
+      "speechStart": 4.087270833333333,
+      "speechEnd": 7.1189374999999995,
+      "captionStart": 98,
+      "captionEnd": 172,
+      "seed": 19283
+    },
+    {
+      "id": "03",
+      "in": 7.708333333333333,
+      "limit": 12.5420625,
+      "end": 12.2920625,
+      "speechStart": 7.732104166666667,
+      "speechEnd": 12.2823125,
+      "captionStart": 186,
+      "captionEnd": 296,
+      "seed": 19294
+    },
+    {
+      "id": "04",
+      "in": 12.791666666666666,
+      "limit": 16.373104166666664,
+      "end": 16.123104166666664,
+      "speechStart": 12.8184375,
+      "speechEnd": 16.094604166666667,
+      "captionStart": 308,
+      "captionEnd": 387,
+      "seed": 19305
+    },
+    {
+      "id": "05",
+      "in": 16.708333333333332,
+      "limit": 21.485125,
+      "end": 21.235125,
+      "speechStart": 16.728166666666667,
+      "speechEnd": 21.2195,
+      "captionStart": 401,
+      "captionEnd": 510,
+      "seed": 19316
+    },
+    {
+      "id": "06",
+      "in": 21.625,
+      "limit": 24.762625,
+      "end": 24.512625,
+      "speechStart": 21.63083333333333,
+      "speechEnd": 24.498083333333334,
+      "captionStart": 519,
+      "captionEnd": 589,
+      "seed": 19327
+    },
+    {
+      "id": "07",
+      "in": 25.041666666666668,
+      "limit": 27.611833333333333,
+      "end": 27.361833333333333,
+      "speechStart": 25.05225,
+      "speechEnd": 27.353270833333333,
+      "captionStart": 601,
+      "captionEnd": 657,
+      "seed": 19338
+    },
+    {
+      "id": "08",
+      "in": 28.0,
+      "limit": 29.568875,
+      "end": 29.318875,
+      "speechStart": 28.018979166666668,
+      "speechEnd": 29.29925,
+      "captionStart": 672,
+      "captionEnd": 704,
+      "seed": 19349
+    },
+    {
+      "id": "09",
+      "in": 29.916666666666668,
+      "limit": 32.43297916666667,
+      "end": 32.18297916666667,
+      "speechStart": 29.944708333333335,
+      "speechEnd": 32.17002083333333,
+      "captionStart": 719,
+      "captionEnd": 773,
+      "seed": 19360
+    },
+    {
+      "id": "10",
+      "in": 34.541666666666664,
+      "limit": 37.293166666666664,
+      "end": 37.043166666666664,
+      "speechStart": 34.568625,
+      "speechEnd": 37.01591666666666,
+      "captionStart": 830,
+      "captionEnd": 889,
+      "seed": 19371
+    },
+    {
+      "id": "11",
+      "in": 37.208333333333336,
+      "limit": 39.842875,
+      "end": 39.592875,
+      "speechStart": 37.23504166666667,
+      "speechEnd": 39.57516666666667,
+      "captionStart": 894,
+      "captionEnd": 951,
+      "seed": 19382
+    },
+    {
+      "id": "12",
+      "in": 40.166666666666664,
+      "limit": 42.41285416666666,
+      "end": 42.16285416666666,
+      "speechStart": 40.18685416666666,
+      "speechEnd": 42.15214583333333,
+      "captionStart": 964,
+      "captionEnd": 1013,
+      "seed": 19393
+    },
+    {
+      "id": "13",
+      "in": 42.375,
+      "limit": 46.91341666666666,
+      "end": 46.66341666666666,
+      "speechStart": 42.40197916666666,
+      "speechEnd": 46.64870833333333,
+      "captionStart": 1018,
+      "captionEnd": 1121,
+      "seed": 19404
+    },
+    {
+      "id": "14",
+      "in": 47.208333333333336,
+      "limit": 50.322833333333335,
+      "end": 50.072833333333335,
+      "speechStart": 47.226375000000004,
+      "speechEnd": 50.04983333333334,
+      "captionStart": 1133,
+      "captionEnd": 1202,
+      "seed": 19415
+    },
+    {
+      "id": "15",
+      "in": 50.25,
+      "limit": 52.91133333333333,
+      "end": 52.66133333333333,
+      "speechStart": 50.270875,
+      "speechEnd": 52.644666666666666,
+      "captionStart": 1207,
+      "captionEnd": 1264,
+      "seed": 19426
+    },
+    {
+      "id": "16",
+      "in": 53.416666666666664,
+      "limit": 56.4194375,
+      "end": 56.1694375,
+      "speechStart": 53.44358333333333,
+      "speechEnd": 56.14791666666667,
+      "captionStart": 1283,
+      "captionEnd": 1348,
+      "seed": 19437
+    },
+    {
+      "id": "17",
+      "in": 56.666666666666664,
+      "limit": 58.6775625,
+      "end": 58.4275625,
+      "speechStart": 56.6701875,
+      "speechEnd": 58.416666666666664,
+      "captionStart": 1360,
+      "captionEnd": 1403,
+      "seed": 19448
+    },
+    {
+      "id": "18",
+      "in": 59.333333333333336,
+      "limit": 63.103375,
+      "end": 62.853375,
+      "speechStart": 59.33770833333334,
+      "speechEnd": 62.833062500000004,
+      "captionStart": 1424,
+      "captionEnd": 1509,
+      "seed": 19459
+    },
+    {
+      "id": "19",
+      "in": 63.625,
+      "limit": 66.07429166666667,
+      "end": 65.82429166666667,
+      "speechStart": 63.63220833333333,
+      "speechEnd": 65.809375,
+      "captionStart": 1527,
+      "captionEnd": 1580,
+      "seed": 19470
+    }
+  ],
+  "shots": [
+    {
+      "id": "01-pyre",
+      "start": 0,
+      "end": 96
+    },
+    {
+      "id": "02-timbers",
+      "start": 96,
+      "end": 182
+    },
+    {
+      "id": "03-street",
+      "start": 182,
+      "end": 304
+    },
+    {
+      "id": "04-shrine",
+      "start": 304,
+      "end": 347
+    },
+    {
+      "id": "05-offering",
+      "start": 347,
+      "end": 400
+    },
+    {
+      "id": "06-witness",
+      "start": 400,
+      "end": 516
+    },
+    {
+      "id": "07-confession",
+      "start": 516,
+      "end": 597
+    },
+    {
+      "id": "08-arrest",
+      "start": 597,
+      "end": 669
+    },
+    {
+      "id": "09-return",
+      "start": 669,
+      "end": 713
+    },
+    {
+      "id": "10-wall",
+      "start": 713,
+      "end": 759
+    },
+    {
+      "id": "11-lamp",
+      "start": 759,
+      "end": 823
+    },
+    {
+      "id": "12-greek",
+      "start": 823,
+      "end": 960
+    },
+    {
+      "id": "13-syriac",
+      "start": 960,
+      "end": 1278
+    },
+    {
+      "id": "14-prison",
+      "start": 1278,
+      "end": 1419
+    },
+    {
+      "id": "15-remembrance",
+      "start": 1419,
+      "end": 1664
+    }
+  ]
+}
