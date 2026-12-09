@@ -21,6 +21,8 @@ Immersion must come from coherence, meaning, pacing, sound, geography, and visua
 
 ## Product Principles
 
+Use [the editorial voice guide](docs/VOICE.md) for Scripture Scroll cards and related editorial copy.
+
 1. Scripture is primary. Commentary, chronology, geography, art, and generated material are supporting layers.
 2. Never fabricate a verse, quotation, source, archaeological claim, historical date, place identification, or theological consensus.
 3. Distinguish explicitly between:
