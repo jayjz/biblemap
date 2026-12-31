@@ -4,7 +4,8 @@
     "deploymentEnabled": {
       "main": false,
       "feat/root-routing-explore-20261027": false,
-      "feat/human-story-portal": false
+      "feat/human-story-portal": false,
+      "fix/watchtower-semver-web-20261231": false
     }
   },
   "trailingSlash": true,
