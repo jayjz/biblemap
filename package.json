@@ -54,5 +54,16 @@
     "eslint-config-next": "16.1.6",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "overrides": {
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "11.0.8"
+    },
+    "@loaders.gl/compression": {
+      "fflate": "0.7.5"
+    },
+    "@loaders.gl/xml": {
+      "fast-xml-parser": "5.12.1"
+    }
   }
 }
