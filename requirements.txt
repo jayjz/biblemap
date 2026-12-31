@@ -3,14 +3,14 @@
 
 # ── Core Data ──────────────────────────────────────────────────
 pandas==2.2.2
-numpy==1.26.4
-requests==2.32.3
+numpy==2.0.2
+requests==2.33.0
 
 # ── Geospatial & DB ────────────────────────────────────────────
-geopandas==0.14.4
+geopandas==1.1.2
 shapely==2.0.4
 SQLAlchemy==2.0.30
 psycopg2-binary==2.9.9
 
 # ── GeoArrow / Parquet Export ──────────────────────────────────
-pyarrow==16.1.0
+pyarrow==26.0.1
